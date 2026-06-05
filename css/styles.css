@@ -1,0 +1,14 @@
+header {
+    background-color: black;
+}
+nav ul {
+    display: flex;
+}
+nav li {
+    color: white;
+    padding: 10px;
+}
+nav a {
+    color: rgb(20, 4, 4);
+    text-decoration: none;
+}
